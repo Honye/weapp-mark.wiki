@@ -1,10 +1,16 @@
+---
+title: 小程序 template 自定义评分组件（精度 0.1）
+tags: [小程序]
+---
 
-![小程序评分组件](http://upload-images.jianshu.io/upload_images/3762216-f09f5b490abcd954.jpg)
+<p align="center"><img src="http://upload-images.jianshu.io/upload_images/3762216-f09f5b490abcd954.jpg" height="450px" alt="小程序 template 评分组件" ></p>
 
 ### 说明
+
 在豆瓣评分中，最终影视评分最大值是10分，而在影评时最大值是5星。因此评分的最大值是可调的。
 
 ### 如何实现
+
 五角星也就两种状态，实星和空星。底部放置空星代表最大评分，顶部放置实星代表实际评分，只需计算出实星与空星的比例，使实星遮盖空星即可得到最终效果。前面的整星不用计算百分比，只需计算最后一个实星与空星的百分比即可。
 
 简单计算流程：

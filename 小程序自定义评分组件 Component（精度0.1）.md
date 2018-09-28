@@ -1,8 +1,12 @@
+---
+title: 小程序 Component 自定义评分组件（精度 0.1）
+tags: [小程序]
+---
 
-![简单预览](http://upload-images.jianshu.io/upload_images/3762216-0f69a5369523e855.jpg)
+<p align="center"><img src="http://upload-images.jianshu.io/upload_images/3762216-0f69a5369523e855.jpg" height="450px" alt="小程序 Component 评分组件" ></p>
 
 网上一直再埋怨小程序没有组件化，现在小程序升级了，提供了自定义组件 Component，目前处于公测阶段。今天体验一回，将之前使用 template 写的评分组件重写了下。
-[小程序自定义评分组件 template（精度0.1）](http://www.jianshu.com/p/daede61f2d72)
+[小程序自定义评分组件 template（精度0.1）](https://github.com/Hongye567/weapp-mark/wiki/小程序自定义评分组件-template（精度0.1）)
 
 从小程序基础库版本 1.6.3 开始，小程序支持简洁的组件化编程。
 
@@ -137,6 +141,7 @@
      }
     ```
 
-组件样式有限制，这里没有使用 FontAwesome，如需使用字体图标可查看[小程序自定义评分组件 template（精度0.1）](http://www.jianshu.com/p/daede61f2d72)
+组件样式有限制，这里没有使用 FontAwesome，如需使用字体图标可查看[小程序自定义评分组件 template（精度0.1）](https://github.com/Hongye567/weapp-mark/wiki/小程序自定义评分组件-template（精度0.1）)
 
 完整源码及使用可查看 [weapp-mark](https://github.com/Hongye567/weapp-mark)
+
