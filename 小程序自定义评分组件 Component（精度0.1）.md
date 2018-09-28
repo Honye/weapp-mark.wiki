@@ -1,10 +1,3 @@
----
-title: 小程序 Component 自定义评分组件（精度 0.1）
-tags: [小程序]
----
-
-<p align="center"><img src="http://upload-images.jianshu.io/upload_images/3762216-0f69a5369523e855.jpg" height="450px" alt="小程序 Component 评分组件" ></p>
-
 网上一直再埋怨小程序没有组件化，现在小程序升级了，提供了自定义组件 Component，目前处于公测阶段。今天体验一回，将之前使用 template 写的评分组件重写了下。
 [小程序自定义评分组件 template（精度0.1）](https://github.com/Hongye567/weapp-mark/wiki/小程序自定义评分组件-template（精度0.1）)
 
@@ -25,7 +18,7 @@ tags: [小程序]
 2. rating.wxml
     wxml 文件中编写布局
 
-    ```html
+    ```xml
     <view class='com-rating'>
       <view class='rating-icon' wx:for='{{[1,2,3,4,5]}}' wx:key='*this'
         bindtap='_handleTap' data-num='{{item}}'>
@@ -122,7 +115,7 @@ tags: [小程序]
     ```
 
 2. .wxml
-    ```html
+    ```xml
     <!-- bindchange 事件需与组件中定义的自定义事件保持一致，如组件定义的 change，这里使用的是 bindchange -->
     <com-rating max="10" rating='6.5' bindchange='handleChange' />
     ```

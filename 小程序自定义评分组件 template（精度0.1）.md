@@ -1,10 +1,3 @@
----
-title: 小程序 template 自定义评分组件（精度 0.1）
-tags: [小程序]
----
-
-<p align="center"><img src="http://upload-images.jianshu.io/upload_images/3762216-f09f5b490abcd954.jpg" height="450px" alt="小程序 template 评分组件" ></p>
-
 ### 说明
 
 在豆瓣评分中，最终影视评分最大值是10分，而在影评时最大值是5星。因此评分的最大值是可调的。
@@ -36,7 +29,7 @@ tags: [小程序]
 ### 源码
 
 #### rating.wxml
-```html
+```xml
 <template name="rating">
   <view class='com-rating'>
     <block wx:for='{{[1,2,3,4,5]}}' wx:key='*this'>
@@ -50,6 +43,7 @@ tags: [小程序]
 ```
 
 #### rating.wxss
+
 ```css
 .com-rating {
   display: inline-block;
@@ -76,7 +70,7 @@ tags: [小程序]
 
 #### 使用
 **page.wxml**
-```html
+```xml
 <import src='../rating/rating' />
 ...
 <template is='rating' data='{{rating:7.3, max:10}}'></template>
